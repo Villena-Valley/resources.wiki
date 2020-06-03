@@ -5,3 +5,7 @@ https://eventbrite.udemy.com/course/learn-how-to-code
 
 ## slack group
 gophers.slack.com
+
+
+## websites
+https://forum.golangbridge.org/ 
