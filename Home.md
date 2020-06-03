@@ -1,4 +1,4 @@
-Welcome to the resources wiki!
+Welcome to the Villena Valley wiki!
 
-
-Please add or edit resources to share
+### Table of Contents:
+1 . [Go Lang] (#Go-Lang)
