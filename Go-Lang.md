@@ -9,3 +9,6 @@ gophers.slack.com
 
 ## websites
 [forum golangbridge](https://forum.golangbridge.org/) 
+
+## how to organize your Go packages
+https://rakyll.org/style-packages/
