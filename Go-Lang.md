@@ -7,5 +7,5 @@ https://eventbrite.udemy.com/course/learn-how-to-code
 gophers.slack.com
 
 
-## websites
-https://forum.golangbridge.org/ 
+## websites
+[forum golangbridge](https://forum.golangbridge.org/) 
