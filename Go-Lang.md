@@ -7,7 +7,7 @@ https://eventbrite.udemy.com/course/learn-how-to-code
 
 
 ## slack group
-gophers.slack.com
+[gophers.slack.com](https://gophers.slack.com)
 
 
 ## websites
